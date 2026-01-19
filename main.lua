@@ -32,7 +32,7 @@ ShaguTweaks.T = setmetatable(ShaguTweaks.T, { __index = function(tab,key)
 end})
 
 ShaguTweaks:RegisterEvent("ADDON_LOADED")
-ShaguTweaks:RegisterEvent("VARIABLES_LOADED")
+ShaguTweaks:RegisterEvent("PLAYER_LOGIN")
 ShaguTweaks:SetScript("OnEvent", function()
   -- flag all external modules as unofficial
   if event == "ADDON_LOADED" then
